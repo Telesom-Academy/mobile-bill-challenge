@@ -1,0 +1,10 @@
+{
+  "name": "mobile-bill-challenge",
+  "version": "1.0.0",
+  "description": "Week 4 challenge: calculate a mobile phone bill",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  }
+}
